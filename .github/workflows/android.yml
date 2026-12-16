@@ -25,8 +25,8 @@ jobs:
       - name: Make gradlew executable
         run: chmod +x gradlew || true
 
-      - name: Build Debug APK
-        run: gradle assembleDebug
+      - name: Build 
+        run: ./gradlew
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
